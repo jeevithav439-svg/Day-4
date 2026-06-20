@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.notification{
+      position:fixed;
+        top:20px;
+          right:20px;
+            background:green;
+              color:white;
+                padding:15px;
+                  border-radius:5px;
+}
+
+button{
+      margin-left:10px;
+}
+</style>
+</head>
+<body>
+
+<div class="notification" id="msg">
+  New Message!
+    <button onclick="closeMsg()">X</button>
+    </div>
+
+    <script>
+    function closeMsg(){
+          document.getElementById("msg").style.display="none";
+    }
+    </script>
+
+    </body>
+    </html>
+    }
+}
+}
